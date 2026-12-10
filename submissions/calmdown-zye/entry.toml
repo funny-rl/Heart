@@ -1,2 +1,2 @@
-name = "zye-ppo"
-description = "MARL: self-play + snapshot league + rule bots (60%), PPO with CTDE critic"
+name = "zye-distill"
+description = "MARL PPO policy distilled from a rule-bot expert and a self-play expert"
