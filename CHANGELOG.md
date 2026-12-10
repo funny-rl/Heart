@@ -9,6 +9,8 @@ follow Semantic Versioning, while environment IDs version game semantics.
   leaderboard results, independently of optional policy aliases.
 - Clarify that submitted graphs and PR descriptions are public and that a
   maintainer publishes the standings after evaluating merged entries.
+- Forbid using leaderboard entries first published on or after 2026-12-11 to
+  train, distill, initialise, or select another entry.
 
 ## [0.1.0] - 2026-09-20
 

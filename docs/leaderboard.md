@@ -15,32 +15,34 @@
 <!-- standings:start -->
 <div align="center">
 
-### 🥇 &nbsp; hyunwoo-jung &nbsp; · &nbsp; **4.62** penalty points per deal
+### 🥇 &nbsp; hyunwoo-jung &nbsp; · &nbsp; **4.42** penalty points per deal
 
-<sub>8,192 complete matches to 100 points · 83,034 deals · rotating seats · shared deals</sub>
+<sub>8,192 complete matches to 100 points · 84,806 deals · rotating seats · shared deals</sub>
 
 </div>
 
 | | GitHub ID / reference | Penalty / deal | vs field | Won | Last | Elo | Matches |
 | :--: | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 🥇 | **hyunwoo-jung** | **4.624** &nbsp;<sub>± 0.027</sub> | −2.48 | 60.2 % | 3.0 % | **1699** &nbsp;<sub>± 3</sub> | 5,520 |
-| 🥈 | **calmdown-zye** | **5.696** &nbsp;<sub>± 0.040</sub> | −1.41 | 38.9 % | 7.2 % | **1614** &nbsp;<sub>± 2</sub> | 5,516 |
-| 🥉 | RL (TA) | 6.321 &nbsp;<sub>± 0.041</sub> | −0.78 | 28.5 % | 12.5 % | 1557 &nbsp;<sub>± 3</sub> | 5,296 |
-| 4 | rule-hard | 8.445 &nbsp;<sub>± 0.042</sub> | +1.34 | 9.0 % | 39.2 % | 1389 &nbsp;<sub>± 2</sub> | 5,456 |
-| 5 | rule-easy | 8.735 &nbsp;<sub>± 0.043</sub> | +1.63 | 8.6 % | 43.5 % | 1376 &nbsp;<sub>± 3</sub> | 5,508 |
-| 6 | rule-medium | 8.806 &nbsp;<sub>± 0.042</sub> | +1.70 | 7.1 % | 45.4 % | 1364 &nbsp;<sub>± 2</sub> | 5,472 |
+| 🥇 | **hyunwoo-jung** | **4.423** &nbsp;<sub>± 0.029</sub> | −2.59 | 64.2 % | 2.3 % | **1723** &nbsp;<sub>± 3</sub> | 4,460 |
+| 🥈 | **calmdown-zye** | **5.075** &nbsp;<sub>± 0.041</sub> | −1.94 | 49.7 % | 4.1 % | **1663** &nbsp;<sub>± 2</sub> | 4,640 |
+| 🥉 | **cji0718** | **6.574** &nbsp;<sub>± 0.044</sub> | −0.44 | 24.8 % | 15.7 % | **1529** &nbsp;<sub>± 2</sub> | 4,800 |
+| 4 | **soeun2537** | **7.803** &nbsp;<sub>± 0.045</sub> | +0.79 | 12.2 % | 31.7 % | **1423** &nbsp;<sub>± 2</sub> | 4,828 |
+| 5 | rule-hard | 8.150 &nbsp;<sub>± 0.044</sub> | +1.13 | 10.4 % | 37.8 % | 1398 &nbsp;<sub>± 2</sub> | 4,680 |
+| 6 | rule-easy | 8.297 &nbsp;<sub>± 0.045</sub> | +1.28 | 10.0 % | 41.1 % | 1386 &nbsp;<sub>± 3</sub> | 4,696 |
+| 7 | rule-medium | 8.483 &nbsp;<sub>± 0.044</sub> | +1.47 | 9.3 % | 42.0 % | 1379 &nbsp;<sub>± 2</sub> | 4,664 |
 
 <div align="center">
 <sub>
 
-Updated 2026-11-06 · field average **7.10** points per deal
+Updated 2026-12-11 · field average **7.02** points per deal
 
 </sub>
 </div>
 <!-- standings:end -->
 
-> **Read it honestly.** `(TA)` marks a policy this project trained; it is here
-> as a yardstick, not as a contender. The figures move when the field moves — a
+> **Read it honestly.** `(TA)` marks a policy this project trained, kept as a
+> yardstick rather than a contender; it sits out this run, so the field is the
+> submitted entries and the rule tiers. The figures move when the field moves — a
 > weak seat absorbs points and lifts everyone else at the table — so compare
 > entries within one run rather than across runs.
 
@@ -261,6 +263,24 @@ may use the same alias because the standings always print the GitHub handle.
 
 A team directory is your 1-to-39-character lowercase GitHub handle: letters,
 digits, and single internal hyphens.
+
+### Other teams' entries are not training material
+
+Every graph under `submissions/` is public, but a graph **first published in the
+standings update of 2026-12-11 or later** must not be used to build another
+entry. That covers any part of training or selecting a policy:
+
+- as an opponent, teammate, or league member during training;
+- as a teacher for distillation or imitation, or as a source of logits, actions,
+  or trajectories;
+- as initial weights, or as the yardstick for picking a checkpoint or tuning.
+
+From this update that means `cji0718`, `soeun2537`, and the `calmdown-zye`
+graph merged in pull request #7, and every entry published after them. Graphs
+that were already in the standings before this update stay usable. The packaged
+rule policies (`heart.make_rule_policy`, `heart.make_rule_pass_policy`) are
+always fine to train against. An entry built in breach of this rule can be
+removed from the standings.
 
 ## How entries are ranked
 
