@@ -1,0 +1,2 @@
+name = "wsp-mlp-v1"
+description = "One-shot LLM-authored Hearts MLP weights, shared per-card scoring and fixed passing. No gradient training."

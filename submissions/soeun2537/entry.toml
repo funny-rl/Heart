@@ -1,0 +1,2 @@
+name = "ppo-card-scorer"
+description = "PPO actor-critic MLP trained vs hard rule bots; scores each card, masked logits for pass and play"

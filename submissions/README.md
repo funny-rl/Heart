@@ -27,6 +27,12 @@ This repository and its pull requests are public, including submitted graphs,
 metadata, and PR descriptions. Do not include your name or student number;
 provide any required course identity separately to the teaching staff.
 
+**Other teams' entries are not training material.** A graph first published in
+the 2026-12-11 standings update or later must not be used as a training
+opponent, a distillation teacher, a data source, initial weights, or a
+checkpoint-selection yardstick. See the
+[leaderboard rules](../docs/leaderboard.md#other-teams-entries-are-not-training-material).
+
 **Submitting again replaces what you had.** A second entry writes to the same
 path, so Git records a modification rather than a new row, and the standings are
 re-run after the merge. The GitHub handle remains your public identifier.
