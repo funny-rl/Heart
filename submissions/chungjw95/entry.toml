@@ -1,0 +1,2 @@
+name = "ppo-ensemble-rewardC-mixB"
+description = "Geometric-mean ensemble of 4 PPO policies (1 update epoch per collection) trained in a mixed league of 3 co-learning agents + rule bots with relative-score reward; 455-dim public features, 512-256 MLP"
