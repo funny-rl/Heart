@@ -1,2 +1,2 @@
-name = "zye-distill"
-description = "MARL PPO policy distilled from a rule-bot expert and a self-play expert"
+name = "zye-mopd-mix3"
+description = "MARL PPO policy distilled from a rule-bot-mix expert and a self-play expert, with a decaying distillation weight"
