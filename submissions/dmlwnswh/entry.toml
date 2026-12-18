@@ -1,0 +1,2 @@
+name = "heart-ac"
+description = "Actor-Critic policy with late-game rollout search."
