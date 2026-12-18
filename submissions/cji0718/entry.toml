@@ -1,2 +1,2 @@
-name = "wsp-mlp-v1"
-description = "One-shot LLM-authored Hearts MLP weights, shared per-card scoring and fixed passing. No gradient training."
+name = "Student-FlatBC"
+description = "BC from Flat Monte Carlo decisions (32 samples per card) on a PPO attention Student. Fixed passing. Single policy at every trick."
